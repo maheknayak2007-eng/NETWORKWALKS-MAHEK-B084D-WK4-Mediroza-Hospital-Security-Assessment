@@ -65,6 +65,13 @@ The application displayed full, unmodified database errors to users, which made 
 - Mediroza_Pentest_Report.pdf — the full report with evidence for every finding
 - screenshots/ — supporting screenshots referenced throughout the report
 
-## ⚖️ Disclaimer
+## 💡 What I Learned
 
-This assessment was carried out in a controlled training environment with explicit written permission as part of the Networkwalks Cybersecurity Internship. None of these techniques should ever be used against a real system without proper authorization.
+This week showed me that the most damaging issues often aren't exotic exploits — they're basics that got skipped: unsanitized input, weak passwords, and a backup file left in a public folder. Checking robots.txt turned out to matter just as much as running SQL injection payloads. Going forward, I want to get faster at recon so I spend less time guessing and more time confirming.
+
+## ✍️ Author
+
+**Nayak Mahek Dharmesh**
+Networkwalks Cybersecurity Internship — Batch B084
+
+🔗 LinkedIn post: https://www.linkedin.com/feed/update/urn:li:activity:7532704402810351616/
